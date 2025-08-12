@@ -10,11 +10,12 @@
     <form method="post">
         {% csrf_token %}
         <div >
-        <label id="un">Username : </label><br>
-        <input for="un" name="un" type="text" class="w-100">
+        <label for="un">Username : </label><br>
+
+        <input id="un" name="un" type="text" class="w-100">
         <br><br>
-        <label id="pw">Password : </label><br>
-        <input for="pw" name="pw" type="password"class="w-100" >
+        <label for="pw">Password : </label><br>
+        <input id="pw" name="pw" type="password"class="w-100" >
         <br>
         <a href="#"><h6 style="padding-left: 150px;">Forgot Password</h6></a>
 

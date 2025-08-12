@@ -34,7 +34,7 @@ def teacher_signin_view(request):
         if teacher.check_password(passw):
             request.session['teacher_id'] = teacher.id
             messages.success(request, f'Welcome {teacher.first_name + teacher.last_name}!')
-            return redirect('add-student')
+            return redirect('')
         
         else:
             messages.error(request, 'Invalid username or password.')

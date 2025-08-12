@@ -21,7 +21,7 @@ class AuditLog(models.Model):
     updated_by = models.ForeignKey(TeacherPortal, on_delete=models.CASCADE )
     student = models.ForeignKey(StudentDetails, on_delete=models.CASCADE)
     old_marks = models.IntegerField(null=True, blank=True, validators=[MaxValueValidator(100), MinValueValidator(0)])
-    new_marks = models.IntegerField(validators=[MaxValueValidator(100), MinValueValidator(0)])
+    new_marks = models.IntegerField(null=True, blank=True, validators=[MaxValueValidator(100), MinValueValidator(0)])
     changed_at = models.DateTimeField(auto_now_add=True)
 
     def __str__(self):
